@@ -5,6 +5,23 @@ reveal effect: hover over the cowl and a mask punches a hole through it,
 showing the layer underneath (`#identity` in `index.html`, currently set to
 `assets/batlogo.jpg` as a placeholder).
 
+## Fill in your details
+
+This is a template — all personal content has been stripped out of
+`index.html` and marked with `[bracketed placeholders]` or `YOUR NAME` /
+`you@example.com`. Search the file for `[` and replace each spot with your
+own info:
+
+- Title tag, nav brand, hero name/tagline/bio
+- About section bio paragraphs, stats, and timeline (`Origin Story` list)
+- `skills` array (name/category/level) — inside the `<script>` block
+- `projects` array (title/description/tech tags) — inside the `<script>` block
+- Contact section (email, LinkedIn, GitHub, location) and the `mailto:` in
+  the contact form script
+- Footer name/tagline
+- `Resume.pdf` link — add your actual resume file with that name, or
+  update the href
+
 ## Adding your own face to the reveal
 
 This copy ships without a personal photo. To restore the "face behind the
